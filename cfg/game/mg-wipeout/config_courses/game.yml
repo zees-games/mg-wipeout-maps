@@ -14,6 +14,8 @@
 # strike_radius: 3.5
 #  [0.0..400.0]
 # strike_damage: 35.0
+# Whether a client draws each strike's column and flash from the gs-fx pools (reused, and the flash counted a...
+# bolt_pool: true
 
 # --- The courses
 # Which courses this server may play, by id. Empty means every one it has.
