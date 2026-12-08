@@ -4,6 +4,24 @@ The courses and arenas for [mg-wipeout](https://github.com/zees-games/mg-wipeout
 
 A course or arena is a JSON document, not a scene. The server reads every `.json` file in its course directory and sends the current one to each client when the round begins, so players need no course files. To add one, drop a file in the directory. The format is in [docs/format.md](docs/format.md).
 
+## Download / Getting started
+
+This is a content pack for a GameSpice game, not a standalone download. Install [Godot 4.7](https://godotengine.org/download), then let [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clone the game and link this pack into it:
+
+```bash
+git clone https://github.com/gamespice-platform/bootstrap.git
+cd gs-bootstrap
+./bootstrap.sh
+```
+
+A ready-to-play bundle is not available yet; it is planned with the games' next release.
+
+## What's in it
+
+| What | Count | Which |
+| --- | --- | --- |
+| Maps (`provides.json`) | 21 |  |
+
 ## Using it
 
 [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clones this repository next to mg-wipeout and links it in as `courses/`. Run `./game.sh` in mg-wipeout and you play these courses. On a server they are delivered as one pack (`wipeout_maps`), which `./game.sh online` and `./game.sh server` build for you.
