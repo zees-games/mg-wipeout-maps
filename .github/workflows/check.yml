@@ -24,6 +24,8 @@ jobs:
               with:
                   python-version: '3.12'
             - run: python3 tools/build.py --check
+            # The model libraries are not in git, so here this checks the worlds' stand-in rows; publish.sh checks the files.
+            - run: python3 -P gs-map-convert-src/tools/check_model_store.py .
             - run: python3 tools/build_provides.py --check
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
