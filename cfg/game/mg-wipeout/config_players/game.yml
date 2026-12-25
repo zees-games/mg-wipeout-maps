@@ -34,6 +34,8 @@
 # course_deaths_eliminate: true
 # Instant death: a fall into the water, or any death on the course, puts the player out for the rest of the R...
 # instant_death: false
+# Players' movement ticks go through gs-player-controller's roster walk, in gs-sim; off is each controller's ...
+# native_walk: true
 # Whether crossing a checkpoint restores health, so one bad stretch is not a slow death.
 # checkpoint_heals: true
 
