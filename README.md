@@ -86,6 +86,13 @@ The JSON is committed and CI runs `--check`. Hand-written and imported documents
 
 mg-wipeout's `examples/headless_courses.tscn` plays every course to the finish with a stand-in and every hazard live. A course it cannot finish inside its clock has a missing window somewhere, and the test says where it got to. mg-wipeout's `tools/race_times.tscn` races a field of eight at each difficulty and is what sets each course's length.
 
+## Shared props
+
+| What | Where |
+|---|---|
+| Models and PBR sets shared by the games | [zees-games/common-props](https://github.com/zees-games/common-props), checked out beside this repository |
+| Staging them as `.stores/` | gs-map-convert `tools/stage_stores.sh <this repository>` (takes `../common-props` by default) |
+
 ## Quality and ongoing improvement
 
 The models, textures, animations, sounds and maps in this pack are improved automatically and recursively by AI agents. [Nightly](https://github.com/gamemann/nightly) keeps a board of improvement items. Agents pick up an item, make the change, render fresh frames and check them with a visual judge. Judge findings become new items, and the loop repeats until the result is production quality. Improvements ship as new pack versions, and the screenshots in this README are re-shot each time. Some assets are still low quality today.
