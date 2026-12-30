@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # Importing the other courses
 
 The Office Course (`wo_office_course`) is the pilot, `wo_dans_course` the second: `tools/import_world.py tools/imports/<id>.json` reads a map through gs-map's BSP mesh tool and writes `worlds/<id>.{json,bin}` plus `courses/<id>.json` with a `world` piece, `kill` volumes and the scripted pieces mapped from the source map's movers. The 18 other hand-built courses (everything in `tools/build.py`, 2 of 19 imported) each need the same steps.

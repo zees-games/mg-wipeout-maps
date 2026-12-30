@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # Course and arena format
 
 The JSON format a server reads from its course directory. See the [README](../README.md) for the packs.
